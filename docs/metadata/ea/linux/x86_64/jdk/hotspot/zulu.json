@@ -18116,5 +18116,53 @@
     "url": "https://static.azul.com/zulu/bin/zulu28.0.59-beta-jdk28.0.0-beta.25-linux_x64.tar.gz",
     "vendor": "zulu",
     "version": "28.0.59"
+  },
+  {
+    "architecture": "x86_64",
+    "features": [
+      "musl"
+    ],
+    "file_type": "tar.gz",
+    "filename": "zulu28.0.61-beta-jdk28.0.0-beta.26-linux_musl_x64.tar.gz",
+    "image_type": "jdk",
+    "java_version": "28.0.0-beta.26",
+    "jvm_impl": "hotspot",
+    "md5": "941c2f1d28a387a12abf6ab4507351d1",
+    "md5_file": "zulu28.0.61-beta-jdk28.0.0-beta.26-linux_musl_x64.tar.gz.md5",
+    "os": "linux",
+    "release_type": "ea",
+    "sha1": "468db3f50543940b67cca748fff83bb0fb2be47e",
+    "sha1_file": "zulu28.0.61-beta-jdk28.0.0-beta.26-linux_musl_x64.tar.gz.sha1",
+    "sha256": "f6c59604b00d000e5cdd93920d69cf4f52518f34969eec4c38fd0b6a7b27c063",
+    "sha256_file": "zulu28.0.61-beta-jdk28.0.0-beta.26-linux_musl_x64.tar.gz.sha256",
+    "sha512": "f061897f806be0b6baf5969f729071ead7ac1f446a3924a85bbca1ae0a9cf51d7ec3a37691c826a58cff212fba9e0b400d5d68df6e3474b24c0b9ea9c8ec7e01",
+    "sha512_file": "zulu28.0.61-beta-jdk28.0.0-beta.26-linux_musl_x64.tar.gz.sha512",
+    "size": 253689321,
+    "url": "https://static.azul.com/zulu/bin/zulu28.0.61-beta-jdk28.0.0-beta.26-linux_musl_x64.tar.gz",
+    "vendor": "zulu",
+    "version": "28.0.61"
+  },
+  {
+    "architecture": "x86_64",
+    "features": [],
+    "file_type": "tar.gz",
+    "filename": "zulu28.0.61-beta-jdk28.0.0-beta.26-linux_x64.tar.gz",
+    "image_type": "jdk",
+    "java_version": "28.0.0-beta.26",
+    "jvm_impl": "hotspot",
+    "md5": "9a0a6fca6d37a0a999ff5f4235685bd9",
+    "md5_file": "zulu28.0.61-beta-jdk28.0.0-beta.26-linux_x64.tar.gz.md5",
+    "os": "linux",
+    "release_type": "ea",
+    "sha1": "a8a192f4b76085755e6ca39195d21dfc6d5644d1",
+    "sha1_file": "zulu28.0.61-beta-jdk28.0.0-beta.26-linux_x64.tar.gz.sha1",
+    "sha256": "ab4a663a93d33a9f78e39abf3df54d8707dc0e2596f059171ec3e835e7129764",
+    "sha256_file": "zulu28.0.61-beta-jdk28.0.0-beta.26-linux_x64.tar.gz.sha256",
+    "sha512": "08f47d2a1676c03bc52c4d05a223fdbdaf6786eda9de4529befb618629719fb5b179dbb8937ce5c8503259fa2fd5e369204a8b570a7374e302d95d2ea7a638e0",
+    "sha512_file": "zulu28.0.61-beta-jdk28.0.0-beta.26-linux_x64.tar.gz.sha512",
+    "size": 251184509,
+    "url": "https://static.azul.com/zulu/bin/zulu28.0.61-beta-jdk28.0.0-beta.26-linux_x64.tar.gz",
+    "vendor": "zulu",
+    "version": "28.0.61"
   }
 ]
