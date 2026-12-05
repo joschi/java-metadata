@@ -21033,6 +21033,31 @@
       "le"
     ],
     "file_type": "tar.gz",
+    "filename": "sapmachine-jre-28-ea.26_linux-ppc64le_bin.tar.gz",
+    "image_type": "jre",
+    "java_version": "28-ea.26",
+    "jvm_impl": "hotspot",
+    "md5": "559b5b75ea529486fd8958a305010b9f",
+    "md5_file": "sapmachine-jre-28-ea.26_linux-ppc64le_bin.tar.gz.md5",
+    "os": "linux",
+    "release_type": "ea",
+    "sha1": "4ce0c65cdebb5bf9f44439e3d9e3b6db23c0ecc8",
+    "sha1_file": "sapmachine-jre-28-ea.26_linux-ppc64le_bin.tar.gz.sha1",
+    "sha256": "bb8812f06c0be22991c54e826c81561dbfae6ff665391edb92eeabff20c68bea",
+    "sha256_file": "sapmachine-jre-28-ea.26_linux-ppc64le_bin.tar.gz.sha256",
+    "sha512": "ac5fa62b714a4e2280e1706801857af1f379886314adc3b86a844eb4fbed2383fc0fcef49c75151f646162f9a332744f86fc5db4adc021d4e892308b3ac8a6ca",
+    "sha512_file": "sapmachine-jre-28-ea.26_linux-ppc64le_bin.tar.gz.sha512",
+    "size": 51758513,
+    "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-28+26/sapmachine-jre-28-ea.26_linux-ppc64le_bin.tar.gz",
+    "vendor": "sapmachine",
+    "version": "28-ea.26"
+  },
+  {
+    "architecture": "ppc64",
+    "features": [
+      "le"
+    ],
+    "file_type": "tar.gz",
     "filename": "sapmachine-jre-28-ea.2_linux-ppc64le_bin.tar.gz",
     "image_type": "jre",
     "java_version": "28-ea.2",
