@@ -12433,6 +12433,31 @@
       "le"
     ],
     "file_type": "tar.gz",
+    "filename": "sapmachine-jdk-21.0.14-ea.5_linux-ppc64le_bin.tar.gz",
+    "image_type": "jdk",
+    "java_version": "21.0.14-ea.5",
+    "jvm_impl": "hotspot",
+    "md5": "ea98c0c4b56001910f4d497a27169383",
+    "md5_file": "sapmachine-jdk-21.0.14-ea.5_linux-ppc64le_bin.tar.gz.md5",
+    "os": "linux",
+    "release_type": "ea",
+    "sha1": "956f2e2d7adc8b3b6f9b230eb93867a51c0413bf",
+    "sha1_file": "sapmachine-jdk-21.0.14-ea.5_linux-ppc64le_bin.tar.gz.sha1",
+    "sha256": "70407fa76061e36e85c1dacf97ac4a0d338209f738d46ec453e224a393f3f065",
+    "sha256_file": "sapmachine-jdk-21.0.14-ea.5_linux-ppc64le_bin.tar.gz.sha256",
+    "sha512": "45f371383aceeb43ab9f53c6ee8a201d268d5733637af05a1b79938fd9a7a6f22907437fcbb7ba0cc699fe1d085b21c9cb3b5e1b4d487500c210a8ece87126f8",
+    "sha512_file": "sapmachine-jdk-21.0.14-ea.5_linux-ppc64le_bin.tar.gz.sha512",
+    "size": 210614951,
+    "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-21.0.14+5/sapmachine-jdk-21.0.14-ea.5_linux-ppc64le_bin.tar.gz",
+    "vendor": "sapmachine",
+    "version": "21.0.14-ea.5"
+  },
+  {
+    "architecture": "ppc64",
+    "features": [
+      "le"
+    ],
+    "file_type": "tar.gz",
     "filename": "sapmachine-jdk-21.0.2-ea.1_linux-ppc64le_bin.tar.gz",
     "image_type": "jdk",
     "java_version": "21.0.2-ea.1",
@@ -18658,6 +18683,31 @@
       "le"
     ],
     "file_type": "tar.gz",
+    "filename": "sapmachine-jdk-25.0.6-ea.5_linux-ppc64le_bin.tar.gz",
+    "image_type": "jdk",
+    "java_version": "25.0.6-ea.5",
+    "jvm_impl": "hotspot",
+    "md5": "66159d12520433e41765e46d018507c2",
+    "md5_file": "sapmachine-jdk-25.0.6-ea.5_linux-ppc64le_bin.tar.gz.md5",
+    "os": "linux",
+    "release_type": "ea",
+    "sha1": "06c32dacd196cc47d79da0658bf38464d19da75e",
+    "sha1_file": "sapmachine-jdk-25.0.6-ea.5_linux-ppc64le_bin.tar.gz.sha1",
+    "sha256": "5780d59bd522361bbefa7c27a2a28b40030136f282ad9599426e7959983b0b83",
+    "sha256_file": "sapmachine-jdk-25.0.6-ea.5_linux-ppc64le_bin.tar.gz.sha256",
+    "sha512": "8657250629de4ce69c17f0a58105dc86bdb28c4e9de6054bacd904f980c492c1b4a7b93ea82d1d8a884b487b31bfb649e6d114ad5bb5e8a256091dd2e7e5618c",
+    "sha512_file": "sapmachine-jdk-25.0.6-ea.5_linux-ppc64le_bin.tar.gz.sha512",
+    "size": 126791337,
+    "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-25.0.6+5/sapmachine-jdk-25.0.6-ea.5_linux-ppc64le_bin.tar.gz",
+    "vendor": "sapmachine",
+    "version": "25.0.6-ea.5"
+  },
+  {
+    "architecture": "ppc64",
+    "features": [
+      "le"
+    ],
+    "file_type": "tar.gz",
     "filename": "sapmachine-jdk-26-ea.10_linux-ppc64le_bin.tar.gz",
     "image_type": "jdk",
     "java_version": "26-ea.10",
@@ -21051,6 +21101,31 @@
     "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-28+26/sapmachine-jdk-28-ea.26_linux-ppc64le_bin.tar.gz",
     "vendor": "sapmachine",
     "version": "28-ea.26"
+  },
+  {
+    "architecture": "ppc64",
+    "features": [
+      "le"
+    ],
+    "file_type": "tar.gz",
+    "filename": "sapmachine-jdk-28-ea.27_linux-ppc64le_bin.tar.gz",
+    "image_type": "jdk",
+    "java_version": "28-ea.27",
+    "jvm_impl": "hotspot",
+    "md5": "4a25a9f1bab040fd21b4d7d7b5de7221",
+    "md5_file": "sapmachine-jdk-28-ea.27_linux-ppc64le_bin.tar.gz.md5",
+    "os": "linux",
+    "release_type": "ea",
+    "sha1": "369af8c9360c8a72d85d89f1d4c12ad9388dcabb",
+    "sha1_file": "sapmachine-jdk-28-ea.27_linux-ppc64le_bin.tar.gz.sha1",
+    "sha256": "49e48165aabc1310fb73b1940d0d0c9f7b1f86274513d5f1bdabcd39d1f29fa6",
+    "sha256_file": "sapmachine-jdk-28-ea.27_linux-ppc64le_bin.tar.gz.sha256",
+    "sha512": "c17d9ece72fd95f5b9149b5c86dad3f227eed33a17ba4929df3c4c1aedc6bbc4233e6f7490eafe407bc78312563cc7ce50473596f5efcdc2d886ccd193ddd3bc",
+    "sha512_file": "sapmachine-jdk-28-ea.27_linux-ppc64le_bin.tar.gz.sha512",
+    "size": 128677231,
+    "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-28+27/sapmachine-jdk-28-ea.27_linux-ppc64le_bin.tar.gz",
+    "vendor": "sapmachine",
+    "version": "28-ea.27"
   },
   {
     "architecture": "ppc64",
@@ -33686,6 +33761,31 @@
       "le"
     ],
     "file_type": "tar.gz",
+    "filename": "sapmachine-jre-21.0.14-ea.5_linux-ppc64le_bin.tar.gz",
+    "image_type": "jre",
+    "java_version": "21.0.14-ea.5",
+    "jvm_impl": "hotspot",
+    "md5": "421490e9810dde23cc328173e0d0ad5c",
+    "md5_file": "sapmachine-jre-21.0.14-ea.5_linux-ppc64le_bin.tar.gz.md5",
+    "os": "linux",
+    "release_type": "ea",
+    "sha1": "8a304f3929efc61d91120f7c6e03059af86279e4",
+    "sha1_file": "sapmachine-jre-21.0.14-ea.5_linux-ppc64le_bin.tar.gz.sha1",
+    "sha256": "f02bb908f11f3d07ed4d43307ee89be624545a7fe4ef471befc57f6c9b125e21",
+    "sha256_file": "sapmachine-jre-21.0.14-ea.5_linux-ppc64le_bin.tar.gz.sha256",
+    "sha512": "c330776b4d8b0742fb7052a0adfbae0581aed3cee28ae9a90a60106f1ca8eef5adbb33a50eb7bd1c3e1cc84e09962481a237b8ee1a43bad9883597ca15066454",
+    "sha512_file": "sapmachine-jre-21.0.14-ea.5_linux-ppc64le_bin.tar.gz.sha512",
+    "size": 53982415,
+    "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-21.0.14+5/sapmachine-jre-21.0.14-ea.5_linux-ppc64le_bin.tar.gz",
+    "vendor": "sapmachine",
+    "version": "21.0.14-ea.5"
+  },
+  {
+    "architecture": "ppc64",
+    "features": [
+      "le"
+    ],
+    "file_type": "tar.gz",
     "filename": "sapmachine-jre-21.0.2-ea.1_linux-ppc64le_bin.tar.gz",
     "image_type": "jre",
     "java_version": "21.0.2-ea.1",
@@ -39911,6 +40011,31 @@
       "le"
     ],
     "file_type": "tar.gz",
+    "filename": "sapmachine-jre-25.0.6-ea.5_linux-ppc64le_bin.tar.gz",
+    "image_type": "jre",
+    "java_version": "25.0.6-ea.5",
+    "jvm_impl": "hotspot",
+    "md5": "094055427db4f29c162990c77dfcebfc",
+    "md5_file": "sapmachine-jre-25.0.6-ea.5_linux-ppc64le_bin.tar.gz.md5",
+    "os": "linux",
+    "release_type": "ea",
+    "sha1": "a93da5533372ce74888a2f3e9d2f6ce81ffbd3ac",
+    "sha1_file": "sapmachine-jre-25.0.6-ea.5_linux-ppc64le_bin.tar.gz.sha1",
+    "sha256": "a4fef38bb5955c145b8f2a66461ad4030c9add5c0400048412862f7708bd5661",
+    "sha256_file": "sapmachine-jre-25.0.6-ea.5_linux-ppc64le_bin.tar.gz.sha256",
+    "sha512": "f25eeaf699401a7ec95ee8b2ebc1318ffbd99f659288ae9c9682981b59be7f7d93b5991504d4a3a6f64cfc2df0a17d2f3e6108fd46741f5c9a6d3259e2087c1c",
+    "sha512_file": "sapmachine-jre-25.0.6-ea.5_linux-ppc64le_bin.tar.gz.sha512",
+    "size": 49457900,
+    "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-25.0.6+5/sapmachine-jre-25.0.6-ea.5_linux-ppc64le_bin.tar.gz",
+    "vendor": "sapmachine",
+    "version": "25.0.6-ea.5"
+  },
+  {
+    "architecture": "ppc64",
+    "features": [
+      "le"
+    ],
+    "file_type": "tar.gz",
     "filename": "sapmachine-jre-26-ea.10_linux-ppc64le_bin.tar.gz",
     "image_type": "jre",
     "java_version": "26-ea.10",
@@ -42304,6 +42429,31 @@
     "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-28+26/sapmachine-jre-28-ea.26_linux-ppc64le_bin.tar.gz",
     "vendor": "sapmachine",
     "version": "28-ea.26"
+  },
+  {
+    "architecture": "ppc64",
+    "features": [
+      "le"
+    ],
+    "file_type": "tar.gz",
+    "filename": "sapmachine-jre-28-ea.27_linux-ppc64le_bin.tar.gz",
+    "image_type": "jre",
+    "java_version": "28-ea.27",
+    "jvm_impl": "hotspot",
+    "md5": "a9c6fd1505110a267fc6fe7e9d7b64c9",
+    "md5_file": "sapmachine-jre-28-ea.27_linux-ppc64le_bin.tar.gz.md5",
+    "os": "linux",
+    "release_type": "ea",
+    "sha1": "5a6efbe7644a18c6d20a362193b1f17c87447862",
+    "sha1_file": "sapmachine-jre-28-ea.27_linux-ppc64le_bin.tar.gz.sha1",
+    "sha256": "46202e4ddc6ffd531d5587e5a4f1e6736eef8319d84832ab6e2c75f6a1de5897",
+    "sha256_file": "sapmachine-jre-28-ea.27_linux-ppc64le_bin.tar.gz.sha256",
+    "sha512": "bd2d56a7c476005c3ea8c0afb39f9a03fc2ebebfd8e561264e822d92a1ea507fdfebb65f4720fbea44e861cdac4c898ce6ab468cdccc9edd59a427369117e5cf",
+    "sha512_file": "sapmachine-jre-28-ea.27_linux-ppc64le_bin.tar.gz.sha512",
+    "size": 51768597,
+    "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-28+27/sapmachine-jre-28-ea.27_linux-ppc64le_bin.tar.gz",
+    "vendor": "sapmachine",
+    "version": "28-ea.27"
   },
   {
     "architecture": "ppc64",
