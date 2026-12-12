@@ -297,5 +297,28 @@
     "url": "https://public.dhe.ibm.com/ibmdl/export/pub/systems/cloud/runtimes/java/8.0.8.75/linux/i386/ibm-java-sdk-8.0-8.75-linux-i386.tgz",
     "vendor": "ibm",
     "version": "8.0.8.75"
+  },
+  {
+    "architecture": "i686",
+    "features": [],
+    "file_type": "tgz",
+    "filename": "ibm-java-sdk-8.0-8.76-linux-i386.tgz",
+    "image_type": "jdk",
+    "java_version": "8.0.8.76",
+    "jvm_impl": "openj9",
+    "md5": "a746004e7f65d9225b4205907b0da6e1",
+    "md5_file": "ibm-java-sdk-8.0-8.76-linux-i386.tgz.md5",
+    "os": "linux",
+    "release_type": "ga",
+    "sha1": "7d32d96481b34d7bded5bd3f8e17c35506c6652b",
+    "sha1_file": "ibm-java-sdk-8.0-8.76-linux-i386.tgz.sha1",
+    "sha256": "da6de0dba698b84c682d743f2165109bb768851aa4d7f4fed98118b00e2c3800",
+    "sha256_file": "ibm-java-sdk-8.0-8.76-linux-i386.tgz.sha256",
+    "sha512": "edf15480b92da1b94d034d58f80136c82f5413f63422d0be18cefa83c67f5caf8b874a9992b422d1e14b0625a37bbeaa0e91309039897f133c9750672a1baac3",
+    "sha512_file": "ibm-java-sdk-8.0-8.76-linux-i386.tgz.sha512",
+    "size": 156039993,
+    "url": "https://public.dhe.ibm.com/ibmdl/export/pub/systems/cloud/runtimes/java/8.0.8.76/linux/i386/ibm-java-sdk-8.0-8.76-linux-i386.tgz",
+    "vendor": "ibm",
+    "version": "8.0.8.76"
   }
 ]

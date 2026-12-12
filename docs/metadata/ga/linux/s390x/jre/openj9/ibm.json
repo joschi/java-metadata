@@ -297,5 +297,28 @@
     "url": "https://public.dhe.ibm.com/ibmdl/export/pub/systems/cloud/runtimes/java/8.0.8.75/linux/s390x/ibm-java-jre-8.0-8.75-linux-s390x.tgz",
     "vendor": "ibm",
     "version": "8.0.8.75"
+  },
+  {
+    "architecture": "s390x",
+    "features": [],
+    "file_type": "tgz",
+    "filename": "ibm-java-jre-8.0-8.76-linux-s390x.tgz",
+    "image_type": "jre",
+    "java_version": "8.0.8.76",
+    "jvm_impl": "openj9",
+    "md5": "91fdf921f061d78bb6a4abea0168a8c6",
+    "md5_file": "ibm-java-jre-8.0-8.76-linux-s390x.tgz.md5",
+    "os": "linux",
+    "release_type": "ga",
+    "sha1": "784746c0ff8e6457a380ef156ca244c392a7d75a",
+    "sha1_file": "ibm-java-jre-8.0-8.76-linux-s390x.tgz.sha1",
+    "sha256": "bc7441950030c7d4fc1045a6cc464a179e365990f8b8b293b7a0b936497563bc",
+    "sha256_file": "ibm-java-jre-8.0-8.76-linux-s390x.tgz.sha256",
+    "sha512": "0feecff2956c1f1286bc30e7a2a81939cf9eda96fb5d603a989619f1cfee865b56267f2c42b257f7dff335333a564449825da9eb0c4079b4af10b1b00a331129",
+    "sha512_file": "ibm-java-jre-8.0-8.76-linux-s390x.tgz.sha512",
+    "size": 137662435,
+    "url": "https://public.dhe.ibm.com/ibmdl/export/pub/systems/cloud/runtimes/java/8.0.8.76/linux/s390x/ibm-java-jre-8.0-8.76-linux-s390x.tgz",
+    "vendor": "ibm",
+    "version": "8.0.8.76"
   }
 ]

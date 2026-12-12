@@ -5931,6 +5931,29 @@
   },
   {
     "architecture": "ppc64le",
+    "features": [],
+    "file_type": "tgz",
+    "filename": "ibm-java-sdk-8.0-8.76-linux-ppc64le.tgz",
+    "image_type": "jdk",
+    "java_version": "8.0.8.76",
+    "jvm_impl": "openj9",
+    "md5": "a64722be42d3baac15fc9473c99a8f2d",
+    "md5_file": "ibm-java-sdk-8.0-8.76-linux-ppc64le.tgz.md5",
+    "os": "linux",
+    "release_type": "ga",
+    "sha1": "cc471332d7361d21061f61f133cc7de7e82811e7",
+    "sha1_file": "ibm-java-sdk-8.0-8.76-linux-ppc64le.tgz.sha1",
+    "sha256": "76c3ec1437c5362e44f2ba33745fcb3309b2c18fbdf5b838a6db4d50f7124495",
+    "sha256_file": "ibm-java-sdk-8.0-8.76-linux-ppc64le.tgz.sha256",
+    "sha512": "c7fc945fa3a4ead24c73cfeaa1d41df35682cda684e7caf75d223c85ec76b192ab04c5956a3919f5b02d53b1c9b2a69deec34b4e1dab4d2c27fa223aa7eb92d5",
+    "sha512_file": "ibm-java-sdk-8.0-8.76-linux-ppc64le.tgz.sha512",
+    "size": 173967229,
+    "url": "https://public.dhe.ibm.com/ibmdl/export/pub/systems/cloud/runtimes/java/8.0.8.76/linux/ppc64le/ibm-java-sdk-8.0-8.76-linux-ppc64le.tgz",
+    "vendor": "ibm",
+    "version": "8.0.8.76"
+  },
+  {
+    "architecture": "ppc64le",
     "features": [
       "lite"
     ],
